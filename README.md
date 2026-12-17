@@ -4,7 +4,7 @@ A fast, responsive portfolio built with plain HTML5, CSS3 and vanilla JavaScript
 
 Content comes from Anuj Kumar's resume (`assets/resume/Anuj_Kumar_Resume.pdf`).
 
-# Features
+## Features
 - Dark theme by default, with a persistent dark/light toggle
 - Sticky navbar, mobile hamburger menu, active-section highlighting
 - Scroll-reveal animations (IntersectionObserver) that respect `prefers-reduced-motion`
