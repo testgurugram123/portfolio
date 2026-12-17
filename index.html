@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj Kumar | SDET & QA Automation Engineer</title>
+  <meta name="description" content="Portfolio of Anuj Kumar, SDET and QA Automation Engineer with 2.5+ years of experience in automation frameworks, API testing, mobile automation and CI/CD." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>
+    // Apply saved theme before first paint to avoid a flash
+    (function () {
+      document.documentElement.classList.add("js");
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Anuj Kumar - home">AK<span>.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+        </button>
+        <a href="assets/resume/Anuj_Kumar_Resume.pdf" class="btn btn-small nav-resume" download="Anuj_Kumar_Resume.pdf">
+          <i class="fa-solid fa-download" aria-hidden="true"></i> Resume
+        </a>
+        <button class="icon-btn hamburger" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero container" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow reveal"><span class="pulse"></span> Open to opportunities</p>
+        <h1 id="hero-title" class="reveal">Hi, I'm <span class="gradient-text">Anuj Kumar</span></h1>
+        <p class="hero-rotator reveal">I automate <span class="rotator" id="rotator" aria-label="APIs, web apps, mobile devices and releases">APIs</span></p>
+        <p class="hero-role reveal">SDET | QA Automation Engineer | Automation Framework Developer</p>
+        <p class="lead reveal">Building scalable automation frameworks, engineering reliable test systems, and accelerating software quality through intelligent automation.</p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn"><i class="fa-solid fa-rocket" aria-hidden="true"></i> Explore My Work</a>
+          <a href="assets/resume/Anuj_Kumar_Resume.pdf" class="btn btn-outline" download="Anuj_Kumar_Resume.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume</a>
+        </div>
+        <ul class="socials reveal" aria-label="Social links">
+          <li><a href="https://github.com/testgurugram123" data-github-link target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://linkedin.com/in/anuj-kumar-9a5639204" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          <li><a href="mailto:anujk8499@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <figure class="portrait">
+          <img src="assets/images/anuj-kumar.jpg" alt="Portrait of Anuj Kumar" width="640" height="640" fetchpriority="high" />
+        </figure>
+        <div class="code-card glass" aria-hidden="true">
+          <div class="code-head"><span></span><span></span><span></span><em>MdmFlow.feature</em></div>
+<pre><code><span class="c-k">Feature:</span> Android Work Profile
+  <span class="c-k">Scenario:</span> Enroll device
+    <span class="c-g">Given</span> device is created via <span class="c-s">API</span>
+    <span class="c-g">When</span>  I enroll using <span class="c-s">Appium</span>
+    <span class="c-g">Then</span>  console shows <span class="c-s">Compliant</span>
+    <span class="c-o">✔ passed · Jenkins #CI</span></code></pre>
+        </div>
+      </div>
+
+      <ul class="hero-stats reveal">
+        <li class="glass stat"><strong data-count="2.5" data-decimals="1" data-suffix="+">2.5+</strong><span>Years Experience</span></li>
+        <li class="glass stat"><strong data-count="400" data-suffix="+">400+</strong><span>Coding Problems Solved</span></li>
+        <li class="glass stat"><strong data-count="15" data-suffix="+">15+</strong><span>GitHub Repositories</span></li>
+        <li class="glass stat"><strong>Web · Mobile · API</strong><span>Automation Across Layers</span></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">About</p>
+        <h2 id="about-title">I don't just find bugs. I prevent them.</h2>
+      </header>
+      <figure class="about-figure glass reveal">
+        <img src="assets/images/automation-pipeline.svg" alt="Illustration of a CI/CD test automation pipeline running API, web and mobile tests with a passing report" width="640" height="420" loading="lazy" />
+      </figure>
+      <div class="about-grid">
+        <p class="about-text reveal">Highly motivated QA Automation Engineer/SDET with 2.5+ years of experience in software testing and automation. Proficient in Java/C#-based automation frameworks, API testing, and CI/CD pipeline integration. Experienced in developing reusable automation components, optimizing test execution, and improving software quality across web, mobile, and API testing layers.</p>
+        <ul class="highlights">
+          <li class="glass reveal"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span>Automation Framework Development</span></li>
+          <li class="glass reveal"><i class="fa-solid fa-plug" aria-hidden="true"></i><span>API Test Automation</span></li>
+          <li class="glass reveal"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i><span>Mobile Automation</span></li>
+          <li class="glass reveal"><i class="fa-solid fa-arrows-spin" aria-hidden="true"></i><span>CI/CD Integration</span></li>
+          <li class="glass reveal"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Scalable Test Architecture</span></li>
+          <li class="glass reveal"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Problem Solving</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container" aria-labelledby="exp-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Experience</p>
+        <h2 id="exp-title">Where I've made an impact</h2>
+      </header>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <article class="glass card">
+            <div class="exp-head">
+              <div>
+                <h3>SDET 1 <span class="at">@ SOTI</span></h3>
+                <p class="meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Gurugram</p>
+              </div>
+              <span class="pill">May 2025 – Present</span>
+            </div>
+            <ul class="bullets">
+              <li>Core member of the automation team contributing to enterprise quality initiatives, reusable automation components, and framework-level technical decisions.</li>
+              <li>Developed automation solutions using C#, OOPS, NUnit, Reqnroll BDD, Playwright, Appium, C# HttpClient, and RestAssured across web, mobile, and API testing layers.</li>
+              <li>Contributed to SOTI's internal simulator package, proprietary NuGet packages, and shared automation components, improving reuse and consistency.</li>
+              <li>Built Jenkins CI/CD execution and automated reporting workflows, reducing manual testing effort by 40% and supporting faster validation and release cycles.</li>
+            </ul>
+          </article>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <article class="glass card">
+            <div class="exp-head">
+              <div>
+                <h3>Java QA Automation Engineer (SDET) <span class="at">@ CodeInsight Technologies Pvt Ltd</span></h3>
+                <p class="meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mohali</p>
+              </div>
+              <span class="pill">Jan 2024 – Apr 2025</span>
+            </div>
+            <ul class="bullets">
+              <li>Automated functional, regression, and E2E web testing using Java, Selenium, TestNG, and Cucumber.</li>
+              <li>Performed REST API testing with Postman and RestAssured and maintained automated test suites.</li>
+              <li>Integrated automation with Jenkins CI/CD and managed test cases and defects in Jira.</li>
+              <li>Collaborated with development and business teams to improve test coverage and identify defects early.</li>
+            </ul>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Skills</p>
+        <h2 id="skills-title">Tools I build with</h2>
+      </header>
+      <div class="skills-grid">
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Languages</h3>
+          <ul class="chips"><li>C#</li><li>Java</li><li>C++</li><li>OOPS</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Web Automation</h3>
+          <ul class="chips"><li>Playwright</li><li>Selenium</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-brands fa-android" aria-hidden="true"></i> Mobile Automation</h3>
+          <ul class="chips"><li>Appium</li><li>Android Enterprise</li><li>ADB</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-plug" aria-hidden="true"></i> API Automation</h3>
+          <ul class="chips"><li>C# HttpClient</li><li>RestAssured</li><li>Postman</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i> BDD &amp; Testing</h3>
+          <ul class="chips"><li>Reqnroll</li><li>BDD Hooks</li><li>NUnit</li><li>TestNG</li><li>JUnit</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-gears" aria-hidden="true"></i> CI/CD &amp; Reporting</h3>
+          <ul class="chips"><li>Jenkins</li><li>CI/CD Pipelines</li><li>Test Reports</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li><li>Maven</li><li>Jira</li><li>Vysor</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-server" aria-hidden="true"></i> Device &amp; Infrastructure</h3>
+          <ul class="chips"><li>In-house Device Farm</li><li>Simulator Mocking</li><li>ADB</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Database</h3>
+          <ul class="chips"><li>SQL</li><li>JDBC</li><li>MySQL</li></ul>
+        </article>
+        <article class="glass card skill-card reveal">
+          <h3><i class="fa-solid fa-mobile-retro" aria-hidden="true"></i> Domain</h3>
+          <ul class="chips"><li>MDM</li><li>Enterprise Mobility</li><li>Device Management</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Projects</p>
+        <h2 id="projects-title">Things I've built</h2>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects by technology">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="csharp" aria-pressed="false">C#</button>
+        <button type="button" class="filter-btn" data-filter="java" aria-pressed="false">Java</button>
+        <button type="button" class="filter-btn" data-filter="api" aria-pressed="false">API</button>
+        <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+        <button type="button" class="filter-btn" data-filter="cicd" aria-pressed="false">CI/CD</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="glass card project reveal" data-tags="csharp api mobile web bdd">
+          <div class="arch" aria-hidden="true">
+            <span class="node">API<small>HttpClient · RestAssured</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">Web<small>Playwright</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">Mobile<small>Appium</small></span>
+          </div>
+          <h3>MDM End-to-End Automation Framework <span class="org">SOTI</span></h3>
+          <p>Enterprise-grade hybrid automation framework designed for API, web UI, and mobile testing.</p>
+          <ul class="bullets">
+            <li>Multi-layer architecture: C# HttpClient and RestAssured for API data setup, Playwright for web UI, Appium for mobile.</li>
+            <li>Reqnroll BDD framework applying OOPS and SOLID principles, with setup, teardown, and cleanup hooks.</li>
+            <li>Owned end-to-end Android Work Profile automation across multiple Android OS versions.</li>
+            <li>Paired selective UI testing with ADB, Vysor, simulator mocking, and the in-house device farm; contributed to proprietary NuGet packages.</li>
+          </ul>
+          <p class="impact"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Reduced manual upgrade testing from 2 weeks to 3 days (~79% efficiency gain).</p>
+          <ul class="badges"><li>C#</li><li>Reqnroll</li><li>NUnit</li><li>Playwright</li><li>Appium</li><li>RestAssured</li><li>ADB</li></ul>
+          <a class="repo-link" data-repo="" href="#contact" hidden><i class="fa-brands fa-github"></i> View repository</a>
+        </article>
+
+        <article class="glass card project reveal" data-tags="cicd api csharp java">
+          <div class="arch" aria-hidden="true">
+            <span class="node">Commit<small>Git</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">Jenkins<small>Execute</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">Report<small>Automated</small></span>
+          </div>
+          <h3>Automation CI/CD Pipeline <span class="org">SOTI</span></h3>
+          <p>Automated test execution and reporting integrated with Jenkins.</p>
+          <ul class="bullets">
+            <li>Automated test execution and CI/CD integration.</li>
+            <li>Regression validation for faster release cycles.</li>
+            <li>Automated reporting workflows.</li>
+          </ul>
+          <p class="impact"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Reduced manual testing effort by 40%.</p>
+          <ul class="badges"><li>Jenkins</li><li>CI/CD</li><li>Automated Reporting</li><li>Git</li></ul>
+          <a class="repo-link" data-repo="" href="#contact" hidden><i class="fa-brands fa-github"></i> View repository</a>
+        </article>
+
+        <article class="glass card project reveal" data-tags="java">
+          <div class="arch" aria-hidden="true">
+            <span class="node">Swing<small>UI</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">JDBC<small>Data access</small></span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="node">MySQL<small>Storage</small></span>
+          </div>
+          <h3>Library Management System</h3>
+          <p>Java desktop application supporting librarian management, book management, issue/return operations, and issued-book tracking.</p>
+          <ul class="badges"><li>Java</li><li>Swing</li><li>JDBC</li><li>MySQL</li></ul>
+          <a class="repo-link" data-repo="" href="#contact" hidden><i class="fa-brands fa-github"></i> View repository</a>
+        </article>
+      </div>
+      <p class="empty-state" id="projects-empty" hidden>No projects match this filter.</p>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section container" aria-labelledby="ach-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Achievements</p>
+        <h2 id="ach-title">Numbers that matter</h2>
+      </header>
+      <ul class="ach-grid">
+        <li class="glass card ach reveal"><i class="fa-solid fa-code" aria-hidden="true"></i><strong>400+</strong><span>Coding problems solved across coding platforms</span></li>
+        <li class="glass card ach reveal"><i class="fa-brands fa-github" aria-hidden="true"></i><strong>15+</strong><span>Repositories maintained on GitHub</span></li>
+        <li class="glass card ach reveal"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><strong>~79%</strong><span>Reduction in manual upgrade testing time</span></li>
+        <li class="glass card ach reveal"><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><strong>40%</strong><span>Reduction in manual testing effort</span></li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section container" aria-labelledby="edu-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Education</p>
+        <h2 id="edu-title">Where I learned</h2>
+      </header>
+      <div class="edu-grid">
+        <article class="glass card reveal">
+          <span class="pill">2020 – 2024</span>
+          <h3>Bachelor of Engineering – Computer Science Engineering</h3>
+          <p class="meta">Panjab University, Chandigarh</p>
+          <p class="score">CGPA: 8.67/10</p>
+        </article>
+        <article class="glass card reveal">
+          <span class="pill">2019</span>
+          <h3>12th – CBSE</h3>
+          <p class="meta">Sarvodaya Niketan, Ramgarh</p>
+          <p class="score">83.20%</p>
+        </article>
+        <article class="glass card reveal">
+          <span class="pill">2017</span>
+          <h3>10th – CBSE</h3>
+          <p class="meta">Angels High School, Hazaribagh</p>
+          <p class="score">CGPA: 10.00/10</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <header class="section-head reveal">
+        <p class="section-kicker">Contact</p>
+        <h2 id="contact-title">Let's build quality together</h2>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:anujk8499@gmail.com">anujk8499@gmail.com</a></li>
+            <li><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><a href="https://linkedin.com/in/anuj-kumar-9a5639204" target="_blank" rel="noopener noreferrer">linkedin.com/in/anuj-kumar-9a5639204</a></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+918529785714">8529785714</a></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn" href="mailto:anujk8499@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email Me</a>
+            <a class="btn btn-outline" href="https://linkedin.com/in/anuj-kumar-9a5639204" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+            <a class="btn btn-outline" href="https://github.com/testgurugram123" data-github-link target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+
+        <form class="glass card contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="2" aria-describedby="name-error" />
+            <small class="error" id="name-error" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" />
+            <small class="error" id="email-error" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required minlength="3" aria-describedby="subject-error" />
+            <small class="error" id="subject-error" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+            <small class="error" id="message-error" role="alert"></small>
+          </div>
+          <button type="submit" class="btn"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> This is a static site: the form is validated in the browser only. Delivering messages requires a backend or an email service (for example Formspree or EmailJS). Until then, submitting opens your email app with the message pre-filled.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Anuj Kumar</p>
+        <p class="footer-role">SDET | QA Automation Engineer</p>
+      </div>
+      <ul class="socials" aria-label="Social links">
+        <li><a href="https://github.com/testgurugram123" data-github-link target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+        <li><a href="https://linkedin.com/in/anuj-kumar-9a5639204" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href="mailto:anujk8499@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year">2026</span> Anuj Kumar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/theme.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
